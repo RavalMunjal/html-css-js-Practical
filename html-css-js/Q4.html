@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Counter with LocalStorage</title>
+
+    <style>
+        .counter-box {
+            margin: 40px;
+            padding: 20px;
+            width: 200px;
+            border: 2px solid black;
+            text-align: center;
+            font-size: 24px;
+        }
+
+        button {
+            padding: 10px 20px;
+            font-size: 20px;
+            margin: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="counter-box">
+        <button id="decrease">-</button>
+        <span id="container">0</span>
+        <button id="increase">+</button>
+    </div>
+
+    <script>
+const container = document.getElementById("#container");
+const decrease = document.getElementById("#decrease");
+const increase = document.getElementById("#decrease");
+
+number.textContent = value;
+increase.addEventListner("click",()=>{
+    increase++;
+    number.textContent = value;
+});
+decrease.addEventListener("click",()=>{
+ decrease--;
+container.textContent = value;
+});
+    </script>
+
+</body>
+</html>

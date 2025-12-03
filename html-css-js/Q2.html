@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Css flex/grid</title>
+    <style>.container {
+    display: flex;
+    flex-wrap: wrap;
+    width: 300px; 
+    gap: 10px;
+}
+.box {
+    width: calc(33.33% - 10px);
+    height: 150px;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 22px;
+    font-weight: bold;
+}
+.h1 { background: #ff595e; }.h2 { background: #ffca3a; }
+.h3 { background: #8ac926; }.h4 { background: #1982c4; }
+.h5 { background: #6a4c93; }.h6 { background: #ff924c; }
+</style>
+</head>
+<body>
+    <div class="container">
+    <div class="box h1">1</div>
+    <div class="box h2">2</div>
+    <div class="box h3">3</div>
+    <div class="box h4">4</div>
+    <div class="box h5">5</div>
+    <div class="box h6">6</div>
+</div>
+
+</body>
+</html>
